@@ -1,0 +1,7 @@
+version: '3'
+
+services:
+  cloth-store:
+    build: .
+    ports:
+      - "8080:80"
